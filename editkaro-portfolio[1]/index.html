@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en" class="theme">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Editkaro.in – Portfolio</title>
+  <meta name="description" content="Editkaro.in portfolio – social media marketing & video editing agency showcasing shorts, long-form, gaming, football, eCommerce ads, documentaries, color grading, anime and ads."/>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg"/>
+  <link rel="preload" as="image" href="assets/posters/short-form.svg"/>
+  <link rel="stylesheet" href="css/styles.css"/>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <div class="logo">
+        <img src="assets/favicon.svg" alt="Editkaro logo" width="32" height="32"/>
+        <div>
+          <div class="brand">Editkaro<span style="color:#7c3aed">.in</span></div>
+          <div class="sub">Social Media Marketing • Video Editing Agency</div>
+        </div>
+      </div>
+      <div class="actions">
+        <button class="btn" id="themeToggle" aria-label="Toggle theme">
+          <span class="icon"><img src="assets/icons/sun.svg" alt="theme"/></span>
+          Theme
+        </button>
+        <a class="btn primary hide-sm" href="#contact">Contact Us</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Work that makes audiences stop scrolling.</h1>
+      <p>From viral shorts to cinematic long-form, we cut, grade, caption and ship content that performs.</p>
+      <div class="chips">
+        <span class="chip">Shorts/Reels/TikTok</span>
+        <span class="chip">UGC & Performance Ads</span>
+        <span class="chip">Gaming Montages</span>
+        <span class="chip">Sports Highlights</span>
+        <span class="chip">Documentary Pacing</span>
+        <span class="chip">Color Grading</span>
+      </div>
+    </section>
+
+    <section class="controls" aria-label="filters and search">
+      <div class="search">
+        <span class="icon"><img src="assets/icons/filter.svg" alt="search icon"/></span>
+        <input id="search" placeholder="Search by title, tag, or client…" autocomplete="off"/>
+      </div>
+      <div class="filters" id="filters" role="tablist" aria-label="Categories">
+        <button class="tag active" data-filter="all" role="tab" aria-selected="true">All</button>
+        <button class="tag" data-filter="short-form" role="tab">Short Form</button>
+        <button class="tag" data-filter="long-form" role="tab">Long Form</button>
+        <button class="tag" data-filter="gaming" role="tab">Gaming</button>
+        <button class="tag" data-filter="football" role="tab">Football</button>
+        <button class="tag" data-filter="ecommerce" role="tab">eCommerce Ads</button>
+        <button class="tag" data-filter="documentary" role="tab">Documentary</button>
+        <button class="tag" data-filter="color-grading" role="tab">Color Grading</button>
+        <button class="tag" data-filter="anime" role="tab">Anime</button>
+        <button class="tag" data-filter="ads" role="tab">Ads</button>
+      </div>
+    </section>
+
+    <section class="grid" id="grid" aria-live="polite">
+      <!-- Cards will be rendered by JS from projects.json -->
+      <noscript>Please enable JavaScript to view the portfolio grid.</noscript>
+    </section>
+
+    <section id="contact" class="footer">
+      <p>Like what you see? <a href="mailto:hello@editkaro.in">hello@editkaro.in</a> • <a href="#">Instagram</a> • <a href="#">LinkedIn</a></p>
+      <p>Built with ♥ for Editkaro.in • Optimized for mobile & desktop</p>
+    </section>
+  </main>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" aria-hidden="true" style="position:fixed;inset:0;display:none;place-items:center;background:rgba(0,0,0,.7);backdrop-filter:blur(4px)">
+    <div role="dialog" aria-label="Video preview" style="width:min(100%,960px);max-width:90%;aspect-ratio:16/9;position:relative;background:#000;border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,.2)">
+      <button id="closeLightbox" aria-label="Close" style="position:absolute;right:8px;top:8px;padding:6px 10px;border-radius:8px;border:1px solid rgba(255,255,255,.2);background:rgba(0,0,0,.4);color:#fff;cursor:pointer">Close</button>
+      <iframe id="lightboxFrame" title="Video" allow="autoplay; encrypted-media" allowfullscreen style="width:100%;height:100%;border:0"></iframe>
+    </div>
+  </div>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+[
+  {
+    "title": "Streetwear Drop Teaser",
+    "category": "short-form",
+    "poster": "posters/short-form.svg",
+    "video": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+    "tags": ["Reels", "Fast Cuts", "Trend Sync"],
+    "client": "UrbanThrd"
+  },
+  {
+    "title": "Founder Story",
+    "category": "long-form",
+    "poster": "posters/long-form.svg",
+    "video": "https://www.youtube.com/watch?v=5qap5aO4i9A",
+    "tags": ["Narrative", "Interview", "B-Roll"],
+    "client": "GrowPod"
+  },
+  {
+    "title": "Valorant Montage V5",
+    "category": "gaming",
+    "poster": "posters/gaming.svg",
+    "video": "https://www.youtube.com/watch?v=RHPVhJteyUw",
+    "tags": ["Sync", "SFX", "Transitions"],
+    "client": "eSportsX"
+  },
+  {
+    "title": "Derby Day Hype",
+    "category": "football",
+    "poster": "posters/football.svg",
+    "video": "https://www.youtube.com/watch?v=vdnA7fCpUR8",
+    "tags": ["Sports", "Slow Motion", "Highlights"],
+    "client": "FutbolPro"
+  },
+  {
+    "title": "30s UGC Ad – Skincare",
+    "category": "ecommerce",
+    "poster": "posters/ecommerce.svg",
+    "video": "https://www.youtube.com/watch?v=8tPnX7OPo0Q",
+    "tags": ["UGC", "Hook-CTA", "Subtitles"],
+    "client": "Glowify"
+  },
+  {
+    "title": "Indie Filmmaker – Mini Doc",
+    "category": "documentary",
+    "poster": "posters/documentary.svg",
+    "video": "https://www.youtube.com/watch?v=ktvTqknDobU",
+    "tags": ["Cinematic", "VO", "Story Arc"],
+    "client": "FilmHaus"
+  },
+  {
+    "title": "Cinematic LUT Pack Demo",
+    "category": "color-grading",
+    "poster": "posters/color-grading.svg",
+    "video": "https://www.youtube.com/watch?v=9bZkp7q19f0",
+    "tags": ["Grading", "Before/After", "Skin Tones"],
+    "client": "LumaLab"
+  },
+  {
+    "title": "AMV: Rising Spirits",
+    "category": "anime",
+    "poster": "posters/anime.svg",
+    "video": "https://www.youtube.com/watch?v=uelHwf8o7_U",
+    "tags": ["AMV", "Beat Sync", "Motion"],
+    "client": "OtakuHub"
+  },
+  {
+    "title": "Q3 Performance Ad – SaaS",
+    "category": "ads",
+    "poster": "posters/ads.svg",
+    "video": "https://www.youtube.com/watch?v=aqz-KE-bpKQ",
+    "tags": ["Performance", "Captions", "Hook"],
+    "client": "StackFlow"
+  }
+]
